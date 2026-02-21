@@ -27,6 +27,11 @@ Service endpoints:
 - Health: `http://localhost:8080/health`
 - WebSocket: `ws://localhost:8080/ws`
 
+To view service logs:
+```bash
+docker compose logs -f app
+```
+
 ## Environment Variables
 See `.env.example`.
 - `DATABASE_URL`
