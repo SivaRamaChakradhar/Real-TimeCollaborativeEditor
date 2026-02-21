@@ -247,3 +247,5 @@ chmod +x test-websocket.sh
 ```
 
 If `websocat` is missing, install it first.
+
+On Windows PowerShell, `curl` is an alias to `Invoke-WebRequest`; use `curl.exe` if you want standard curl behavior.
